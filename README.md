@@ -1,20 +1,32 @@
-# 🤖 AI Agent - Менеджер ботов для обработки статей
+# 🧠 AIrticle  
+**AI-powered post manager and article generator**
 
-Telegram-бот для автоматического создания кратких выжимок из статей с использованием AI и публикации результатов в канале.
+PostMind is a smart automation tool that helps you manage, test, and generate articles using **AI models** through the [OpenRouter API](https://openrouter.ai/).  
+It features a **Telegram bot interface**, making it simple and fast to interact with AI — no coding required.
 
-## 🚀 Возможности
+---
 
-- **📖 Парсинг статей** - автоматическое извлечение контента с веб-страниц
-- **🧠 AI-анализ** - создание структурированных выжимок с помощью различных AI-моделей
-- **📢 Автопубликация** - автоматическая публикация результатов в Telegram-канал
-- **🔄 Мультимодельность** - поддержка нескольких AI-моделей (OpenAI, Mistral, Gemini и др.)
-- **⚡ Асинхронная обработка** - быстрое выполнение без блокировки основного потока
+## 🚀 Features
+- 🤖 **AI integration** — connect to multiple OpenRouter models and view available ones  
+- 🧪 **Model testing** — quickly test model performance directly in Telegram  
+- 📰 **Article summarization & generation** — create AI-written summaries and posts  
+- ⚙️ **Modular architecture** — easy to extend with new AI providers or commands  
+- 💬 **Telegram bot commands** for managing posts and AI workflows  
 
-## 🛠 Установка и настройка
+---
 
-### 1. Клонирование и настройка окружения
+## 🧩 Tech Stack
+- **Python 3.10+**
+- **TeleBot (pyTelegramBotAPI)**
+- **OpenRouter API**
+- **asyncio / requests**
+- **Markdown-formatted Telegram messages**
 
-```bash
-cp .env.example .env
+---
 
-pip install -r requirements.txt
+## 📦 Installation
+
+1. **Clone this repository**
+   ```bash
+   git clone https://github.com/yourusername/PostMind.git
+   cd PostMind
