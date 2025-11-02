@@ -121,7 +121,7 @@ class ArticleBot:
             test_prompt = "Напиши короткое приветствие (2-3 предложения)"
             result = self.ai_processor.client.query(
                 prompt=test_prompt,
-                model="openai",
+                model="gpt-5-nano",
                 max_tokens=100
             )
             

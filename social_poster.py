@@ -42,8 +42,7 @@ class SocialPoster:
     
     def _format_message(self, content: str, original_url: str = None) -> str:
         """Форматирует сообщение для публикации"""
-        message = f"<b>📚 Выжимка статьи</b>\n\n"
-        message += f"{content}\n\n"
+        message = content + "\n\n"
         
         if original_url:
             message += f"🔗 <a href='{original_url}'>Читать оригинал</a>"
